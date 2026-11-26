@@ -1,0 +1,28 @@
+{
+  "order": 1,
+  "name": "normal",
+  "data_path": "E:/denglin/dataset/MSRS/MSRS-train",
+  "epochs": 88,
+  "lr": 0.001,
+  "batch_size": 4,
+  "model_name": "GBFreq.pth",
+  "save_path": "./model/",
+  "two_stage": {
+    "stage1_epochs": 32,
+    "stage2_lr": 0.0002,
+    "stage1": {
+      "alpha": 0.0,
+      "beta": 2.0,
+      "gamma": 4.0,
+      "delta": 0.5,
+      "epsilon": 0.0
+    },
+    "stage2": {
+      "alpha": 2.5,
+      "beta": 1.0,
+      "gamma": 4.0,
+      "delta": 2.5,
+      "epsilon": 0.6
+    }
+  }
+}
