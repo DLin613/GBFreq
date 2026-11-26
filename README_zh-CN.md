@@ -1,4 +1,4 @@
-# ✨ Adaptive Granular and Frequency Interaction for Infrared and Visible Image Fusion
+# ✨ GBFreq：自适应粒球与频率交互的红外与可见光图像融合
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-2.5%2B-ee4c2c?logo=pytorch&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-Supported-76B900?logo=nvidia&logoColor=white)
 
@@ -6,7 +6,7 @@
 
 > 🌡️ 红外 × 📷 可见光，让互补信息在融合图像中相遇。
 
-这里是论文 **Adaptive Granular and Frequency Interaction for Infrared and Visible Image Fusion** 的代码仓库，围绕自适应粒球与频率交互开展红外与可见光图像融合研究。
+这里是论文 **GBFreq：自适应粒球与频率交互的红外与可见光图像融合** 的代码仓库，围绕自适应粒球与频率交互开展红外与可见光图像融合研究。
 
 📌 **当前为部分开源阶段：已公开网络结构、相关组件和损失函数。论文接收后，将进一步公开自适应粒球代码、训练代码、融合代码及网络权重。**
 

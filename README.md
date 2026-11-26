@@ -1,4 +1,4 @@
-# ✨ Adaptive Granular and Frequency Interaction for Infrared and Visible Image Fusion
+# ✨ GBFreq: Adaptive Granular Ball and Frequency Interaction for Infrared and Visible Image Fusion
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-2.5%2B-ee4c2c?logo=pytorch&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-Supported-76B900?logo=nvidia&logoColor=white)
 
@@ -6,7 +6,7 @@
 
 > 🌡️ Infrared × 📷 Visible: bringing complementary information together.
 
-This repository accompanies the paper **Adaptive Granular and Frequency Interaction for Infrared and Visible Image Fusion**, which explores adaptive granular balls and frequency interaction for infrared and visible image fusion.
+This repository accompanies the paper **GBFreq: Adaptive Granular Ball and Frequency Interaction for Infrared and Visible Image Fusion**, which explores adaptive granular balls and frequency interaction for infrared and visible image fusion.
 
 📌 **This is a partial release: the network architecture, supporting components, and loss functions are currently available. Adaptive granular ball code, training code, fusion code, and model weights will be released after the paper is accepted.**
 
